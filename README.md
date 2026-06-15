@@ -179,8 +179,8 @@ Japón,125800000,377975,Asia
 
 ## Video demostrativo
 
-[Insertar link al video aquí]
+[Trabajo Práctico Integrador - Programación](https://youtu.be/Dtu4lqEoN7U)
 
 ## Documentación en PDF
 
-[Insertar link al PDF aquí]
+[TPI Programación - Marco Teórico](https://drive.google.com/file/d/1V9D0zuJr6NCtQ3qtUvoAUwMhy4NDByxh/view?usp=sharing)
