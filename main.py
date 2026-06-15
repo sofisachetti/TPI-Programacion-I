@@ -1,5 +1,6 @@
 '''
 Trabajo Práctico Integrador - Programación I
+Gestión de Datos de Países en Python: filtros, ordenamientos y estadísticas 
 Tecnicatura Universitaria en Programación a Distancia - Universidad Tecnológica Nacional
 Grupo 167
 Alumnos: Sofía Sachetti - 
@@ -650,7 +651,7 @@ FUNCIONES DE MENU
 Al haber opciones que dentro tienen anidado otro menu, se decidio por modularizar el menu.
 Hay dos funciones que solamente imprimen el menu:
     mostrar_menu() -> muestar el menu princial
-    mostrar:menu_filtros() -> solament eimprime el menu para la opcion 4
+    mostrar_menu_filtros() -> solament eimprime el menu para la opcion 4
 Despues hay dos funciones que manejan la lógica de los menues:
     ejecutar_opcion_filtros() -> maneja la logica de las opciones del menu de los filtros en la opcion 4
     ejecutar_opcion() -> maneja la logica de las opciones del menu principal. Retorna un booleano: true para continuar, false para salir

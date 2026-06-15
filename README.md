@@ -14,7 +14,6 @@ Tecnicatura Universitaria en Programación — UTN
 | Nombre completo | Comisión |
 |---|---|
 | Sofía Sachetti | 7 |
-| [Nombre Integrante 2] | [Legajo] |
 
 ---
 
